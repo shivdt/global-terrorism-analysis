@@ -1,3 +1,4 @@
+```text
 global-terrorism-analysis/
 ├── data/                      
 │   ├── raw/                   # The original, messy GTD dataset (ignored by git)
@@ -13,3 +14,4 @@ global-terrorism-analysis/
 ├── .gitignore                 # Make sure to ignore raw data so you don't break GitHub!
 ├── README.md                  # Explain how to open the Power BI file
 └── requirements.txt           # pandas, numpy, scikit-learn
+```
