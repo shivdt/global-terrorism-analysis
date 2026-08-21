@@ -223,9 +223,10 @@ venv/
 .venv/
 
 # Data storage
-data/
+#data/
 *.xlsx
 *.zip
+*.pdf
 # *.csv Intentionally Commented
 
 # Kaggle API tokens
