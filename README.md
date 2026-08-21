@@ -17,3 +17,4 @@ global-terrorism-analysis/
 ├── README.md                  # Explain how to open the Power BI file
 └── requirements.txt           # pandas, numpy, scikit-learn
 ```
+
